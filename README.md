@@ -1,16 +1,32 @@
-## Hi there 👋
+### Привет, я Илья 👋
 
-<!--
-**cuclik413/cuclik413** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Продукт-менеджер и AI-энтузиаст. Студент Физтех-школы бизнеса МФТИ (совместная образовательная программа МФТИ и Сбера). Собираю продукты от идеи до прода — сам считаю unit-экономику, сам пишу промпты, сам деплою.
 
-Here are some ideas to get you started:
+- 🏆 ТОП-100 кейс-чемпионата «Маяки» Сбера — проект «СберОпора»
+- 🚀 Сейчас: руковожу отделом продаж и разработкой внутренней CRM в школах МФТИ
+- 🤖 Учусь и практикуюсь в промпт-инжиниринге, вайбкодинге и AI-агентах
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📌 Проекты
+
+**[Easy Parking](https://github.com/cuclik413/easy-parking)** — автоматизация оплаты платной парковки
+Telegram-мини-апп + веб-платформа: старт/продление/завершение сессии по GPS/ГЛОНАСС без диагностических разъёмов, интеграция оплаты, личный кабинет.
+🌐 Прод: [easy-parking-production.up.railway.app](https://easy-parking-production.up.railway.app)
+Акселератор Сбера · привлечено 2 млн ₽ инвестиций
+
+**[Roomy](https://github.com/Andrew90909/68-1)** — AI-дизайн интерьера
+Проект в рамках обучения в Корпоративном университете Сбербанка («Low-Code платформы»): MVP за 2 дня — пользовательский флоу, AI-пайплайн, sprint-планирование.
+
+**[GenAI-intensive](https://github.com/cuclik413/GenAI-intensive)** — практика по промпт-инжинирингу и LLM
+Домашние задания и эксперименты с генеративными моделями.
+
+---
+
+### 🛠 Стек и инструменты
+
+`Python` · `Prompt Engineering` · `LLM Agents` · `Google Sheets/Excel automation` · `Miro` · `Git/GitHub` · `Reveal.js`
+
+### 📫 Контакты
+
+[Telegram: @i4mists](https://t.me/i4mists) · xaska.2003@yandex.ru
